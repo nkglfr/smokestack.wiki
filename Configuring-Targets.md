@@ -1,4 +1,4 @@
-<# Configuring targets, and adjusting them
+## Configuring targets, and adjusting them
  
 A target that is badly sized produces noise: loss that is not loss, a median
 that mixes machines, red bars that mean nothing. This page explains how to
